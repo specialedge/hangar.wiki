@@ -6,6 +6,6 @@ Hangar is the first artefact management system to benefit from being modular - i
 * Simple & Stateless
 * AWS High Availability
 
-* Ephemeral Build Agents 
+
 
 
