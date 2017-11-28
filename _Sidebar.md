@@ -1,4 +1,3 @@
-##  My menu
 * [Home][home]
 * [Concepts][concepts]
 * [Getting Started][getting_started]
