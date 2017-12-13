@@ -3,7 +3,7 @@ To use Hangar as your main repository, add the following directive to your setti
 
 ```xml
 <mirrors>
-    <mirror>
+  <mirror>
     <id>hangar</id>
     <url>$$your-hangar-url/java</url>
     <mirrorOf>central</mirrorOf>
