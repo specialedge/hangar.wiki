@@ -1,1 +1,1 @@
-Welcome to the hangar wiki!
+Welcome to the Hangar wiki!
